@@ -12,3 +12,5 @@ p, ul { margin: 0 0 .75rem; }
 a { color: var(--link); }
 img { display: block; max-width: 100%; width: 15rem; border-radius: 16px; margin: 1.25rem 0; }
 footer, .soft { color: var(--soft); font-size: .875rem; }
+
+main img{height:auto}
